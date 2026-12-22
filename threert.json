@@ -1,0 +1,12 @@
+{
+  "name": "Bike NYC",
+  "id": "app.threert.bikenyc",
+  "version": "0.1.0",
+  "build": 1,
+  "description": "Ride a bike through New York on ThreeRT's native renderer.",
+  "renderer": "webgpu",
+  "web": "https://bikearoundnyc.com",
+  "package": "https://threert.dev/bike-nyc/package/",
+  "resolution": 1080,
+  "input": { "keyboard": { "needs": ["input.text", "input.pointer"] } }
+}

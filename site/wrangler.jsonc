@@ -1,0 +1,12 @@
+// threert.dev/bike-nyc/: a Worker of its own, so it never touches the main site's deploys. tools/deploy.sh
+{
+  "name": "threert-bike-nyc",
+  "main": "worker.js",
+  "compatibility_date": "2026-11-01",
+  "assets": { "directory": "../.threert/site", "binding": "ASSETS", "html_handling": "none" },
+  "routes": [
+    { "pattern": "threert.dev/bike-nyc", "zone_name": "threert.dev" },
+    { "pattern": "threert.dev/bike-nyc/*", "zone_name": "threert.dev" }
+  ],
+  "workers_dev": false
+}

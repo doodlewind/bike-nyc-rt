@@ -1,0 +1,5 @@
+# The game is its author's work: nothing of it is committed here.
+mirror/
+stage/
+.threert/
+node_modules/
